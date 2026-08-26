@@ -1,1 +1,0 @@
-# bhopaljamiat.github.io
