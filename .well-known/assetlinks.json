@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.bhopaljamiat.twa",
+        "sha256_cert_fingerprints": ["6E:8D:82:30:EA:7E:38:24:3D:8F:EB:C1:45:E4:DC:E6:85:67:56:86:B6:FC:5D:EF:6A:5D:DD:90:1F:FC:A3:85"]
+      }
+    }]
